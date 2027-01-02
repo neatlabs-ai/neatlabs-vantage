@@ -66,7 +66,7 @@ The problem: finding the right people across 58+ cybersecurity specialties is ti
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/cyberintel-source-finder.git
+git clone https://github.com/neatlabs-ai/neatlabs-vantage.git
 
 # Open the tool
 open cyberintel-source-finder/neatlabs-linkedin-finder.html
